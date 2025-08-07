@@ -1,0 +1,22 @@
+body {
+  background-color: #111;
+  color: #fff;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+  border: 2px solid #fff;
+  border-radius: 10px;
+}
+
+.destaque {
+  color: #00ffaa;
+  margin-top: 20px;
+}
